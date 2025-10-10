@@ -5,7 +5,7 @@ export default function Home() {
 export async function getServerSideProps({ req, resolvedUrl }) {
   return {
     redirect: {
-      destination: `http://localhost:3030${resolvedUrl}`,
+      destination: `http://app-staging.humaans.io${resolvedUrl}`,
       permanent: false,
     },
   };
